@@ -1,0 +1,1 @@
+[![Architecture diagram of munishpatel/collabgetaway](https://gitdiagram.com/munishpatel/collabgetaway/diagram.png)](https://gitdiagram.com/munishpatel/collabgetaway?utm_source=readme&utm_medium=picture)
